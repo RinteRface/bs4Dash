@@ -470,7 +470,7 @@ tab_cards_tab <- tabItem(
   br(),
   br(),
   # Vertical panels: TO DO
-  tabsetPanel(
+  bs4Dash::tabsetPanel(
     id = "tabsetpanel3",
     selected = "Tab 2",
     vertical = TRUE,
